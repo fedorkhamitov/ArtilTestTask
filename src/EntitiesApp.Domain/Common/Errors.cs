@@ -43,4 +43,22 @@ public static class Errors
             => Error.Infrastructure("external.service.unavailable", 
                 $"External service '{serviceName}' is unavailable{(endpoint != null ? $" at {endpoint}" : "")}");
     }
+    
+    public static class Authentication
+    {
+        public static Error InvalidCredentials()
+            => Error.Validation("auth.invalid.credentials", "Invalid username or password");
+
+        public static Error UserAlreadyExists(string? field = null)
+            => Error.Conflict("auth.user.exists", $"User with this {field ?? "credentials"} already exists");
+
+        public static Error TokenInvalid()
+            => Error.Validation("auth.token.invalid", "Invalid or expired token");
+
+        public static Error InsufficientPermissions()
+            => Error.Validation("auth.insufficient.permissions", "Insufficient permissions to perform this action");
+
+        public static Error UserNotActive()
+            => Error.Validation("auth.user.not.active", "User account is not active");
+    }
 }

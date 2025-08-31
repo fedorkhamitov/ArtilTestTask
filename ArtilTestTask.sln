@@ -1,8 +1,39 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EntitiesApp.Application", "src\EntitiesApp.Application\EntitiesApp.Application.csproj", "{E1D29564-F18A-4594-B45F-84BB956BC7A8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EntitiesApp.Api", "src\EntitiesApp.Api\EntitiesApp.Api.csproj", "{B23AB287-353A-4E74-9C97-062DBC0BE788}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EntitiesApp.Domain", "src\EntitiesApp.Domain\EntitiesApp.Domain.csproj", "{1034C380-E62F-49BE-8241-B5E7B8752828}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EntitiesApp.Infrastructure", "src\EntitiesApp.Infrastructure\EntitiesApp.Infrastructure.csproj", "{BE214908-B405-4E9F-BE34-55A2A9D37D60}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{8D071197-74B2-43E4-8E06-016758130549}"
+	ProjectSection(SolutionItems) = preProject
+		docker-compose.yml = docker-compose.yml
+	EndProjectSection
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
 		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E1D29564-F18A-4594-B45F-84BB956BC7A8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E1D29564-F18A-4594-B45F-84BB956BC7A8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E1D29564-F18A-4594-B45F-84BB956BC7A8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E1D29564-F18A-4594-B45F-84BB956BC7A8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B23AB287-353A-4E74-9C97-062DBC0BE788}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B23AB287-353A-4E74-9C97-062DBC0BE788}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B23AB287-353A-4E74-9C97-062DBC0BE788}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B23AB287-353A-4E74-9C97-062DBC0BE788}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1034C380-E62F-49BE-8241-B5E7B8752828}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1034C380-E62F-49BE-8241-B5E7B8752828}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1034C380-E62F-49BE-8241-B5E7B8752828}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1034C380-E62F-49BE-8241-B5E7B8752828}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BE214908-B405-4E9F-BE34-55A2A9D37D60}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BE214908-B405-4E9F-BE34-55A2A9D37D60}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BE214908-B405-4E9F-BE34-55A2A9D37D60}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BE214908-B405-4E9F-BE34-55A2A9D37D60}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal

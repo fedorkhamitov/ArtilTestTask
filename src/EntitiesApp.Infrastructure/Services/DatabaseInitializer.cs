@@ -85,7 +85,7 @@ public class DatabaseInitializer
         _settings = settings.Value;
     }
 
-    public async Task InitializeAsync(int recordCount = 100000, int batchSize = 10000)
+    public async Task InitializeAsync(int recordCount = 1000, int batchSize = 100)
     {
         var database = _mongoClient.GetDatabase(_settings.DatabaseName);
         var collection = database.GetCollection<Book>(_settings.BooksCollectionName);

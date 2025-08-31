@@ -1,6 +1,9 @@
 ﻿namespace EntitiesApp.Application.Models;
 
-public class GenresResponse
+/// <summary>
+/// Ответ со списком жанров
+/// </summary>
+public record GenresResponse
 {
-    
+    public List<string> Genres { get; init; } = [];
 }

@@ -1,4 +1,4 @@
-﻿namespace EntitiesApp.Application.Models;
+﻿namespace EntitiesApp.Application.Models.Filters;
 
 public enum SortDirection
 {
